@@ -13,3 +13,11 @@ Run `swift test` for code changes. Changes to Accessibility behavior, signing, o
 Treat documentation as part of substantive implementation and fixes. Before finishing, reconcile changed behavior, accepted strategy, non-obvious constraints, and reusable failure lessons with one authoritative owner: source comments for local rationale, tests/types/tooling for enforceable contracts, the README for current public or setup behavior, and ADRs for durable cross-cutting decisions. Update affected pointers instead of duplicating explanations, and do not preserve a work log or abandoned approach unless its failure constrains future choices.
 
 Add concise source comments where code could otherwise look arbitrary or be "simplified" into breaking a safety property. Explain the why, invariant, platform quirk, ordering constraint, or fail-closed reason—not what the syntax does. Keep each comment beside the code it protects, update or remove it when the behavior changes, and inspect nearby tests and ADRs before deleting an odd-looking workaround.
+
+<!-- skod-skills:routing:start -->
+## Skill Discovery and Routing
+
+Before acting, check the skill menu (this project's skills and the skod-skills pack). A matching project skill outranks a pack skill. Read the matching skill's SKILL.md completely and follow it; if it has a playbook table, run each playbook the table calls for. If nothing matches, answer directly. If the owner is unclear, check this project's AGENTS.md routing section.
+
+If a needed skill seems missing, it may be stack-gated: list them with `node scripts/link-project.js --list` from the skod-skills pack.
+<!-- skod-skills:routing:end -->
